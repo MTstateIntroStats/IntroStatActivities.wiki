@@ -4,4 +4,4 @@ This quizork did not go well at all. There are two main issues I saw:
 
 2. They weren't ready to do a hypothesis test on their own. The concept of seeking evidence to contradict a null hypothesis didn't sink in right away after Helper-Hinderer, but most of them seemed to get it after the ESP activity. If we could rearrange things so they do both Helper-Hinderer and ESP before the quizork I believe they would learn it more effectively.
 
-Most of them approached the quizork in completely incorrect ways. I don't think giving this assignment at this point was an effective use of their time.
+Most of them approached the quizork in completely incorrect ways. They weren't practicing the concepts we wanted them to know, so I don't think giving this assignment at this point was an effective use of their time.
