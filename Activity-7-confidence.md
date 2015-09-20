@@ -14,3 +14,8 @@ But back to the bigger issue: In the past we have shown a picture of 100 CI's ba
 Another point from last year might be useful: in evaluations the TEAL students very often requested more lecture, and I think that lecture has its place. The activities attempt to get students to build the concepts for themselves (with some guidance) - a "constructivist" approach.  If they can do that, chance are far greater that they will retain the concepts for much longer.  Lecture is also needed to keep them on the right track.
 
 Assessment/Evaluation is another tough issue. I think we too often resort to asking questions that are based on rote memorization. We should be trying to develop higher level skills like comparison and synthesis.  
+
+----
+I'm now thinking that the wiki platform is not well suited to a discussion.
+I'm going to look into google groups forum instead.  J R-C.
+---
