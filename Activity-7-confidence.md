@@ -16,6 +16,5 @@ Another point from last year might be useful: in evaluations the TEAL students v
 Assessment/Evaluation is another tough issue. I think we too often resort to asking questions that are based on rote memorization. We should be trying to develop higher level skills like comparison and synthesis.  
 
 ----
-I'm now thinking that the wiki platform is not well suited to a discussion.
-I'm going to look into google groups forum instead.  J R-C.
----
+I'm now thinking that the wiki platform is not well suited to a discussion. I'm going to look into google groups forum instead.  J R-C.
+
