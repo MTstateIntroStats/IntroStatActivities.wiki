@@ -5,7 +5,7 @@ Even if the kids think they are learning because they are doing all the problems
 
 Now knowing how the students will be evaluated, I wish I would have spent a chunk of time lecturing before the activity.
 
-
+----
 Hmm, I'm trying out this wiki now, and I don't see how Michael's comments above will show as separate form comments I will add below. (Jim Robison-Cox)
 It is tough to get the right balance between lecture and group work. This activity just got added this summer, and certainly needs editing.  I want to make the difference more clear between numbers 2-8 which use the confidence demo web app  (simulates new samples based on known p) and the other parts of the activity.  In # 9 we go back to analyzing data, so there should be a more obvious break. 
 
